@@ -17,3 +17,9 @@ def networkserverFolder():
     SubLink = r'C:\\Users\\peydo\\NetworkServer\\Network Shortcuts\\Desktop\\Sub Folder\\NetworkServer'
     os.symlink(NetWorkServerLocation, SubLink, target_is_directory=True)
     print("Link created")
+
+def MinecraftWorldSymlink():
+    minecraftBedrockWorld = r'C:\\Users\\peydo\\AppData\\Roaming\\Minecraft Bedrock\\Users\\13451980103026866941\\games\\com.mojang\\minecraftWorlds'
+    minecraftBedrockSyncWorld = r'C:\\Users\\peydo\\NetworkServer\\Network Shortcuts\\Desktop\\Sub Folder\\Folder Shortcuts\\MinecraftBedrockWorlds'
+    os.symlink(minecraftBedrockWorld,minecraftBedrockSyncWorld, target_is_directory=True)
+    print("Link created")
